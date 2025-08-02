@@ -1,0 +1,156 @@
+/* Container */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Card */
+.profile-card {
+  background-color: #fff;
+  max-width: 350px;
+  width: 100%;
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Avatar */
+.avatar {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  display: block;
+  border: 4px solid #90caf9;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover .avatar {
+  transform: scale(1.05);
+}
+
+/* Text */
+.username {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.email {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-style: italic;
+}
+
+/* Bio */
+.bio {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 20px;
+  line-height: 1.4;
+  text-align: center;
+  transition: all 0.4s ease;
+  opacity: 1;
+  max-height: 100px;
+  overflow: hidden;
+}
+
+.bio.hidden {
+  opacity: 0;
+  max-height: 0;
+  margin-bottom: 0;
+  transform: translateY(-10px);
+}
+
+/* Button */
+.toggle-btn {
+  background-color: #6200ea;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.avatar {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;       
+  border-radius: 50%;       
+  border: 4px solid #90caf9;
+  display: block;
+  margin: 0 auto 15px;
+  transition: transform 0.3s ease;
+}
+
+
+.toggle-btn:hover {
+  background-color: #3700b3;
+  transform: scale(1.05);
+}
+.avatar-container-glass {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  padding: 5px;
+  background: rgba(255, 255, 255, 0.1); /* translucent glass look */
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  backdrop-filter: blur(10px);          /* 🧊 frosted glass effect */
+  -webkit-backdrop-filter: blur(10px);  /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+  transition: transform 0.4s ease;
+}
+
+.avatar-container-glass:hover {
+  transform: scale(1.05);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.app-container {
+  background: linear-gradient(135deg, #c3ecf7, #f5c6ec);
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Responsive */
+@media (max-width: 400px) {
+  .profile-card {
+    padding: 20px 15px;
+  }
+
+  .username {
+    font-size: 20px;
+  }
+
+  .bio {
+    font-size: 14px;
+  }
+}
+
